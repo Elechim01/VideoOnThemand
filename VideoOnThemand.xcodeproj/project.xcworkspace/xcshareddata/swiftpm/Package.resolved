@@ -1,5 +1,5 @@
 {
-  "originHash" : "9813cdeca5e785dd41d58bb149e9b5a30d2ec47010cc6372ec1112a8ecc96687",
+  "originHash" : "c7c9100abc3760fa1682ed9f8e7cc133cff482fd4f8be1191b9b4959c7f2191b",
   "pins" : [
     {
       "identity" : "abseil-cpp-binary",
@@ -17,6 +17,15 @@
       "state" : {
         "revision" : "3b62f154d00019ae29a71e9738800bb6f18b236d",
         "version" : "10.19.2"
+      }
+    },
+    {
+      "identity" : "elechimcore",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:Elechim01/ElechimCore.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "d2a5e6f58265abc305346cb010a2571cf1e99663"
       }
     },
     {
@@ -107,6 +116,15 @@
       "state" : {
         "revision" : "540318ecedd63d883069ae7f1ed811a2df00b6ac",
         "version" : "2.4.0"
+      }
+    },
+    {
+      "identity" : "servicesvideoonthemand",
+      "kind" : "remoteSourceControl",
+      "location" : "git@github.com:Elechim01/ServicesVideoOnTheMand.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "d4be83a3097dea36e190ce22c99e79db8477ea83"
       }
     },
     {

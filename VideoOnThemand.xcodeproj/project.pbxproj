@@ -587,9 +587,9 @@
 			mainGroup = C4C7A77E28A2A08B001CB803;
 			packageReferences = (
 				C4AB2EFE2EB79AC200DAE7BF /* XCLocalSwiftPackageReference "../CachedAsyncImage" */,
-				C45934432F7AAE07002661E6 /* XCLocalSwiftPackageReference "../ElechimCore" */,
-				C45934462F7AAED6002661E6 /* XCLocalSwiftPackageReference "../Services" */,
 				C459345F2F7BD097002661E6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				C4B6909130D311C300435245 /* XCRemoteSwiftPackageReference "ElechimCore" */,
+				C4B6909230D3127600435245 /* XCRemoteSwiftPackageReference "ServicesVideoOnTheMand" */,
 			);
 			productRefGroup = C4C7A78828A2A08B001CB803 /* Products */;
 			projectDirPath = "";
@@ -927,7 +927,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.MicheleManniello.VideoOnThemandDebug;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 3;
 				TVOS_DEPLOYMENT_TARGET = 26.0;
 			};
@@ -959,7 +959,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.MicheleManniello.VideoOnThemand;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 3;
 				TVOS_DEPLOYMENT_TARGET = 26.0;
 			};
@@ -998,14 +998,6 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		C45934432F7AAE07002661E6 /* XCLocalSwiftPackageReference "../ElechimCore" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../ElechimCore;
-		};
-		C45934462F7AAED6002661E6 /* XCLocalSwiftPackageReference "../Services" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../Services;
-		};
 		C4AB2EFE2EB79AC200DAE7BF /* XCLocalSwiftPackageReference "../CachedAsyncImage" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = ../CachedAsyncImage;
@@ -1019,6 +1011,22 @@
 			requirement = {
 				kind = upToNextMajorVersion;
 				minimumVersion = 10.0.0;
+			};
+		};
+		C4B6909130D311C300435245 /* XCRemoteSwiftPackageReference "ElechimCore" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "git@github.com:Elechim01/ElechimCore.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		C4B6909230D3127600435245 /* XCRemoteSwiftPackageReference "ServicesVideoOnTheMand" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "git@github.com:Elechim01/ServicesVideoOnTheMand.git";
+			requirement = {
+				branch = main;
+				kind = branch;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
