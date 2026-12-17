@@ -10,6 +10,7 @@ import SwiftUI
 import AVKit
 import Combine
 import ElechimCore
+import Services
 
 @MainActor
 final class PlayerManager: ObservableObject {
@@ -37,6 +38,9 @@ final class PlayerManager: ObservableObject {
                     player.play()
                 case .failed:
                     CustomLog.error(category: .VM, "Item fallito: \(String(describing: item.error))")
+                    if let error = item.error {
+                        Reporter.shared.report(error, category: .VM)
+                    }
                     errorPlayer = true
                 default:
                     break
@@ -56,6 +60,7 @@ final class PlayerManager: ObservableObject {
             try AVAudioSession.sharedInstance().setActive(true)
         } catch  {
             CustomLog.error(category: .VM, "Attivazione audio: \(error.localizedDescription)")
+            Reporter.shared.report(error, category: .VM)
         }
     }
     
@@ -70,8 +75,11 @@ final class PlayerManager: ObservableObject {
         
         for name in names {
             NotificationCenter.default.publisher(for: name)
+                .receive(on: DispatchQueue.main)
                 .sink { notification in
-                    CustomLog.error(category: .VM, "\(name.rawValue): \(String(describing: notification.userInfo))")
+                    let message = "\(name.rawValue): \(String(describing: notification.userInfo))"
+                    CustomLog.error(category: .VM, message )
+                    Reporter.shared.report(message, category: .VM)
                 }
                 .store(in: &diagnostic)
         }
@@ -80,9 +88,23 @@ final class PlayerManager: ObservableObject {
             .receive(on: DispatchQueue.main)
             .sink { [weak self] status in
                 let reason = self?.player.reasonForWaitingToPlay?.rawValue ?? "-"
-                CustomLog.debug(category: .VM, "timeControlStatus: \(status.rawValue), attesa: \(reason)")
+                let message = "timeControlStatus: \(status.rawValue), attesa: \(reason)"
+                CustomLog.debug(category: .VM, message)
+                Reporter.shared.report(message, category: .VM)
             }
             .store(in: &diagnostic)
     }
     
+}
+
+struct SystemPlayerView: UIViewControllerRepresentable {
+    let player: AVPlayer
+
+    func makeUIViewController(context: Context) -> AVPlayerViewController {
+        let controller = AVPlayerViewController()
+        controller.player = player
+        return controller
+    }
+
+    func updateUIViewController(_ controller: AVPlayerViewController, context: Context) {}
 }

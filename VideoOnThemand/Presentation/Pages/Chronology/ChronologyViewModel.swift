@@ -58,6 +58,7 @@ class ChronologyViewModel: ObservableObject {
     
     func showError(error: any Error) {
         CustomLog.debug(category: .VM, "\(error.localizedDescription)")
+        Reporter.shared.report(error, category: .VM)
         Utils.showError(alertMessage: &alertMessage, showAlert: &showAlert, from: error)
     }
     

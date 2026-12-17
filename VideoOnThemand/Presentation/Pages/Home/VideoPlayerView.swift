@@ -17,7 +17,7 @@ struct VideoPlayerView: View {
     @Environment(\.dismiss) var dismiss
     
     var body: some View {
-        VideoPlayer(player: playerManager.player)
+        SystemPlayerView(player: playerManager.player)
             .ignoresSafeArea(.all,edges: .all)
             .onAppear {
                 guard playerManager.player.currentItem == nil,
@@ -29,7 +29,9 @@ struct VideoPlayerView: View {
                 playerManager.load(playerItem)
                 
                 Task {
+                    #if !DEBUG
                     await homeviewModel.updateData(selectedFilm: film)
+                    #endif
                 }
                 print("onAppear: player.currentItem:", playerManager.player.currentItem != nil)
                 
