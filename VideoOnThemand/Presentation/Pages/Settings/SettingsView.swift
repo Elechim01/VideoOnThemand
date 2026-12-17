@@ -72,7 +72,7 @@ struct SettingsView: View {
                             showAlert.toggle()
                         }
                         
-                        GlassButtonView(text: homeViewModel.orderAscending ? "SETTINGS.DESCENDENTING".localized() : "SETTINGS.ASCENDING".localized()) {
+                        GlassButtonView(text: homeViewModel.orderAscending ? "SETTINGS.DESCENDING".localized() : "SETTINGS.ASCENDING".localized()) {
                             homeViewModel.orderAscending.toggle()
                         }
                     }
