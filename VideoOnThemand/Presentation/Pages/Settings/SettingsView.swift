@@ -72,7 +72,7 @@ struct SettingsView: View {
                             showAlert.toggle()
                         }
                         
-                        GlassButtonView(text: homeViewModel.orderAscending ? "SETTINGS.DESCENDENTING".localized() : "SETTINGS.ASCENDENTING".localized()) {
+                        GlassButtonView(text: homeViewModel.orderAscending ? "SETTINGS.DESCENDENTING".localized() : "SETTINGS.ASCENDING".localized()) {
                             homeViewModel.orderAscending.toggle()
                         }
                     }
@@ -101,7 +101,7 @@ struct SettingsView: View {
         }
         .padding()
         .alert("HOME.ALERT.LOGOUT.TITLE".localized(), isPresented: $showAlert) {
-            Button("HOME.ALERT.LOGOUT.CANCEL".localized(),role: .cancel){
+            Button("CANCEL".localized(),role: .cancel){
                 showAlert = false
             }
             Button("HOME.ALERT.LOGOUT.CONFIRM",role: .destructive){

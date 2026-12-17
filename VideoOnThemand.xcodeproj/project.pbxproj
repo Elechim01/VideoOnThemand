@@ -275,8 +275,7 @@
 			children = (
 				C45934542F7BBA54002661E6 /* Coordinator */,
 				C459344F2F7BB8A0002661E6 /* DependecyInjection */,
-				C459343E2F7AAC72002661E6 /* Views */,
-				C459343D2F7AAC6A002661E6 /* ViewModels */,
+				C459343E2F7AAC72002661E6 /* Pages */,
 				C459343C2F7AAC60002661E6 /* Components */,
 			);
 			path = Presentation;
@@ -297,18 +296,7 @@
 			path = Components;
 			sourceTree = "<group>";
 		};
-		C459343D2F7AAC6A002661E6 /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-				C4C7A79A28A2A1A9001CB803 /* LoginViewModel.swift */,
-				C4C7A7A128A2A4CF001CB803 /* HomeViewModel.swift */,
-				C4CC5D082E5DB14C00C4B007 /* ChronologyViewModel.swift */,
-				C4BCC8BC2F7E61E200AB4144 /* PlayerManager.swift */,
-			);
-			path = ViewModels;
-			sourceTree = "<group>";
-		};
-		C459343E2F7AAC72002661E6 /* Views */ = {
+		C459343E2F7AAC72002661E6 /* Pages */ = {
 			isa = PBXGroup;
 			children = (
 				C4CC5D172E5DC96500C4B007 /* ManagerView */,
@@ -317,7 +305,7 @@
 				C4CC5D112E5DC64600C4B007 /* Settings */,
 				C4CC5D102E5DC63D00C4B007 /* Home */,
 			);
-			path = Views;
+			path = Pages;
 			sourceTree = "<group>";
 		};
 		C459343F2F7AACEC002661E6 /* Data */ = {
@@ -463,6 +451,7 @@
 			children = (
 				C4C7A7BB28A2C298001CB803 /* HomeView.swift */,
 				C4C7A7C128A507D5001CB803 /* VideoPlayerView.swift */,
+				C4C7A7A128A2A4CF001CB803 /* HomeViewModel.swift */,
 			);
 			path = Home;
 			sourceTree = "<group>";
@@ -480,6 +469,7 @@
 			isa = PBXGroup;
 			children = (
 				C4E532632E5CCE1000AEADBB /* ChronologyView.swift */,
+				C4CC5D082E5DB14C00C4B007 /* ChronologyViewModel.swift */,
 			);
 			path = Chronology;
 			sourceTree = "<group>";
@@ -487,6 +477,7 @@
 		C4CC5D162E5DC95800C4B007 /* Login */ = {
 			isa = PBXGroup;
 			children = (
+				C4C7A79A28A2A1A9001CB803 /* LoginViewModel.swift */,
 				C4C7A7A328A2A573001CB803 /* LoginView.swift */,
 			);
 			path = Login;
@@ -497,6 +488,7 @@
 			children = (
 				C4CC5D132E5DC66800C4B007 /* PageManager.swift */,
 				C4C7A78C28A2A08B001CB803 /* ContentView.swift */,
+				C4BCC8BC2F7E61E200AB4144 /* PlayerManager.swift */,
 			);
 			path = ManagerView;
 			sourceTree = "<group>";
