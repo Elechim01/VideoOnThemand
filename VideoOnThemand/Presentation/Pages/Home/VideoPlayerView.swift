@@ -44,12 +44,12 @@ struct VideoPlayerView: View {
             .onDisappear {
                 playerManager.stop()
             }
-            .alert("Errore nel caricamento del video", isPresented: $playerManager.errorPlayer, actions: {
+            .alert("VIDEO.PLAYER.ERROR".localized(), isPresented: $playerManager.errorPlayer, actions: {
                 Button {
                     playerManager.errorPlayer.toggle()
                     dismiss()
                 } label: {
-                    Text("Chiudi")
+                    Text("CLOSE".localized())
                 }
             })
     }

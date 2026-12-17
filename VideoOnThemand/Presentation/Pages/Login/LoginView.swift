@@ -54,7 +54,7 @@ struct LoginView: View {
                                 .font(.title2)
                         }
                         
-                        SecureField("LOGIN.TEXTFIELD.EMAIL".localized(), text: $loginViewModel.password)
+                        SecureField("LOGIN.TEXTFIELD.PASSWORD".localized(), text: $loginViewModel.password)
                             .font(.title2)
                             .padding()
                             .glassEffect(.regular, in: .buttonBorder)
@@ -68,7 +68,7 @@ struct LoginView: View {
                             await coordinator.login()
                         }
                     }, label: {
-                        Text("Login")
+                        Text("LOGIN.ACTION".localized())
                             .font(.title2)
                             .fontWeight(.semibold)
                             .padding(.vertical, 20)
@@ -111,7 +111,7 @@ struct LoginView: View {
             self.loginViewModel.checkStatus()
         })
         .alert("LOGIN.REMOVE.CREDENTIAL".localized(), isPresented: $showDeleteRememberedCredential) {
-            Button("LOGIN.REMOVE.CREDENTIAL.CANCEL".localized(), role: .cancel) { }
+            Button("CANCEL".localized(), role: .cancel) { }
             Button("LOGIN.REMOVE.CREDENTIAL.DELETE".localized(), role: .destructive) {
                 loginViewModel.deleteRememberCredential()
             }
@@ -119,7 +119,7 @@ struct LoginView: View {
             Text("LOGIN.REMOVE.CREDENTIAL.MESSAGE".localized())
         }
         .alert(loginViewModel.errorMessage, isPresented: $loginViewModel.showError, actions: {
-            Button("LOGIN.OK".localized(), role: .cancel) {
+            Button("OK".localized(), role: .cancel) {
                 loginViewModel.showError = false
             }
         })
