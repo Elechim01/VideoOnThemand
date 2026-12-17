@@ -47,7 +47,7 @@ struct HomeView: View {
             }
         })
         .alert(homeviewModel.alertMessage, isPresented: $homeviewModel.showAlert, actions: {
-            Button("OK",role: .cancel){
+            Button("OK".localized(),role: .cancel){
                 homeviewModel.showAlert.toggle()
             }
         })

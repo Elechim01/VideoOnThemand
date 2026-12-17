@@ -275,8 +275,7 @@
 			children = (
 				C45934542F7BBA54002661E6 /* Coordinator */,
 				C459344F2F7BB8A0002661E6 /* DependecyInjection */,
-				C459343E2F7AAC72002661E6 /* Views */,
-				C459343D2F7AAC6A002661E6 /* ViewModels */,
+				C459343E2F7AAC72002661E6 /* Pages */,
 				C459343C2F7AAC60002661E6 /* Components */,
 			);
 			path = Presentation;
@@ -297,18 +296,7 @@
 			path = Components;
 			sourceTree = "<group>";
 		};
-		C459343D2F7AAC6A002661E6 /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-				C4C7A79A28A2A1A9001CB803 /* LoginViewModel.swift */,
-				C4C7A7A128A2A4CF001CB803 /* HomeViewModel.swift */,
-				C4CC5D082E5DB14C00C4B007 /* ChronologyViewModel.swift */,
-				C4BCC8BC2F7E61E200AB4144 /* PlayerManager.swift */,
-			);
-			path = ViewModels;
-			sourceTree = "<group>";
-		};
-		C459343E2F7AAC72002661E6 /* Views */ = {
+		C459343E2F7AAC72002661E6 /* Pages */ = {
 			isa = PBXGroup;
 			children = (
 				C4CC5D172E5DC96500C4B007 /* ManagerView */,
@@ -317,7 +305,7 @@
 				C4CC5D112E5DC64600C4B007 /* Settings */,
 				C4CC5D102E5DC63D00C4B007 /* Home */,
 			);
-			path = Views;
+			path = Pages;
 			sourceTree = "<group>";
 		};
 		C459343F2F7AACEC002661E6 /* Data */ = {
@@ -463,6 +451,7 @@
 			children = (
 				C4C7A7BB28A2C298001CB803 /* HomeView.swift */,
 				C4C7A7C128A507D5001CB803 /* VideoPlayerView.swift */,
+				C4C7A7A128A2A4CF001CB803 /* HomeViewModel.swift */,
 			);
 			path = Home;
 			sourceTree = "<group>";
@@ -480,6 +469,7 @@
 			isa = PBXGroup;
 			children = (
 				C4E532632E5CCE1000AEADBB /* ChronologyView.swift */,
+				C4CC5D082E5DB14C00C4B007 /* ChronologyViewModel.swift */,
 			);
 			path = Chronology;
 			sourceTree = "<group>";
@@ -487,6 +477,7 @@
 		C4CC5D162E5DC95800C4B007 /* Login */ = {
 			isa = PBXGroup;
 			children = (
+				C4C7A79A28A2A1A9001CB803 /* LoginViewModel.swift */,
 				C4C7A7A328A2A573001CB803 /* LoginView.swift */,
 			);
 			path = Login;
@@ -497,6 +488,7 @@
 			children = (
 				C4CC5D132E5DC66800C4B007 /* PageManager.swift */,
 				C4C7A78C28A2A08B001CB803 /* ContentView.swift */,
+				C4BCC8BC2F7E61E200AB4144 /* PlayerManager.swift */,
 			);
 			path = ManagerView;
 			sourceTree = "<group>";
@@ -564,7 +556,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2630;
-				LastUpgradeCheck = 1340;
+				LastUpgradeCheck = 2660;
 				TargetAttributes = {
 					C4BCC8C12F7E6CB700AB4144 = {
 						CreatedOnToolsVersion = 26.3;
@@ -740,7 +732,6 @@
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = G7DSPSWXXC;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -768,7 +759,6 @@
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = G7DSPSWXXC;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -791,6 +781,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
@@ -821,6 +812,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = G7DSPSWXXC;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -841,6 +833,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = appletvos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				TVOS_DEPLOYMENT_TARGET = 15.4;
@@ -851,6 +844,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
@@ -881,6 +875,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = G7DSPSWXXC;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -894,6 +889,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = appletvos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				TVOS_DEPLOYMENT_TARGET = 15.4;
@@ -908,9 +904,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = VideoOnThemand/VideoOnThemand.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEVELOPMENT_ASSET_PATHS = "\"VideoOnThemand/Preview Content\"";
-				DEVELOPMENT_TEAM = G7DSPSWXXC;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VideoOnThemand/Info.plist;
@@ -940,9 +935,8 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = VideoOnThemand/VideoOnThemand.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEVELOPMENT_ASSET_PATHS = "\"VideoOnThemand/Preview Content\"";
-				DEVELOPMENT_TEAM = G7DSPSWXXC;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = VideoOnThemand/Info.plist;

@@ -1,0 +1,60 @@
+/* 
+  Localizable.strings
+  VideoOnThemand
+
+  Created by Michele Manniello on 15/08/25.
+  
+*/
+
+// Login
+"LOGIN.TITLE" = "Welcome to the app";
+"LOGIN.SUBTITLE" = "Sign in to watch your videos";
+"LOGIN.EMAIL.TEXT" = "Email address";
+"LOGIN.TEXTFIELD.EMAIL" = "Enter your email address";
+"LOGIN.PASSWORD.TEXT" = "Password";
+"LOGIN.TEXTFIELD.PASSWORD" = "Enter your password";
+"LOGIN.ACTION" = "Sign in";
+"LOGIN.REMEMBER.CREDENTIAL" = "Use saved credentials";
+"LOGIN.REMOVE.CREDENTIAL" = "Are you sure you want to remove your credentials?";
+"LOGIN.REMOVE.CREDENTIAL.DELETE" = "Remove";
+"LOGIN.REMOVE.CREDENTIAL.MESSAGE" = "After removing your credentials, you will need to enter them again.";
+
+// Home
+"HOME.TITLE" = "Your videos";
+"HOME.PAGE.PICKER" = "Section";
+"HOME.PAGE.VIDEO" = "Videos";
+"HOME.PAGE.IMPOSTAZIONI" = "Settings";
+"HOME.PAGE.CRONOLOGIA" = "History";
+"HOME.ALERT.LOGOUT.TITLE" = "Are you sure you want to sign out?";
+"HOME.ALERT.LOGOUT.CONFIRM" = "Sign out";
+
+// Chronology
+"CHRONOLOGY.TITLE" = "Your viewing history";
+"CHRONOLOGY.DETAIL.TITLE" = "Title";
+"CHRONOLOGY.DATE" = "Date";
+
+// Video Player
+"VIDEO.PLAYER.ERROR" = "Unable to load the video";
+"LOADING.MESSAGE" = "Loading...";
+
+// General
+"OK" = "OK";
+"CANCEL" = "Cancel";
+"CLOSE" = "Close";
+
+// Settings
+"SETTINGS.NAME" = "First name";
+"SETTINGS.SURNAME" = "Last name";
+"SETTINGS.CELL" = "Phone";
+"SETTINGS.EMAIL" = "Email";
+"SETTINGS.PASSWORD" = "Password";
+"SETTINGS.HIDE.PASSWORD" = "Hide password";
+"SETTINGS.SHOW.PASSWORD" = "Show password";
+"SETTINGS.SPACE" = "Storage";
+"SETTINGS.FREE" = "Free";
+"SETTINGS.SECTION.USER" = "User";
+"SETTINGS.LIST" = "View as list";
+"SETTINGS.GRID" = "View as grid";
+"SETTINGS.LOGOUT" = "Sign out";
+"SETTINGS.DESCENDING" = "Sort descending";
+"SETTINGS.ASCENDING" = "Sort ascending";
