@@ -75,6 +75,7 @@ class HomeViewModel: ObservableObject {
     }
     
     private func createMetadataItem(for identifier: AVMetadataIdentifier,value: Any) -> AVMetadataItem {
+        
         let item = AVMutableMetadataItem()
         item.identifier = identifier
         item.value = value as? NSCopying & NSObjectProtocol
@@ -160,6 +161,7 @@ class HomeViewModel: ObservableObject {
     
     func showError(error: any Error) {
         CustomLog.debug(category: .VM, "\(error.localizedDescription)")
+        Reporter.shared.report(error, category: .VM)
         Utils.showError(alertMessage: &alertMessage, showAlert: &showAlert, from: error)
     }
     

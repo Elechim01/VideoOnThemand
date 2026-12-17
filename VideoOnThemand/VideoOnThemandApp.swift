@@ -7,6 +7,9 @@
 
 import SwiftUI
 import Firebase
+import AVFAudio
+import ElechimCore
+import Services
 
 
 class AppDelegate: NSObject,UIApplicationDelegate {
@@ -22,6 +25,16 @@ struct VideoOnThemandApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) var delegate
     
     @StateObject private var coordinator = Coordinator()
+    
+    
+    init() {
+        do {
+            try AVAudioSession.sharedInstance().setCategory(.playback, mode: .moviePlayback)
+        } catch {
+            CustomLog.error(category: .VM, "Categoria audio: \(error.localizedDescription)")
+            Reporter.shared.report(error, category: .VM)
+        }
+    }
     
     var body: some Scene {
         WindowGroup {

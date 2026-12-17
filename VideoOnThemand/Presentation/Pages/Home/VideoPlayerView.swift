@@ -17,25 +17,26 @@ struct VideoPlayerView: View {
     @Environment(\.dismiss) var dismiss
     
     var body: some View {
-        VideoPlayer(player: playerManager.player)
+        SystemPlayerView(player: playerManager.player)
             .ignoresSafeArea(.all,edges: .all)
             .onAppear {
-                guard let url = URL(string: film.url) else { return }
+                guard playerManager.player.currentItem == nil,
+                      let url = URL(string: film.url) else { return }
                 
                 let playerItem = AVPlayerItem(url: url)
                 playerItem.externalMetadata = homeviewModel.createMetadata(title: film.nome)
                 
-                playerManager.replaceItem(with: playerItem)
+                playerManager.load(playerItem)
                 
                 Task {
+                    #if !DEBUG
                     await homeviewModel.updateData(selectedFilm: film)
+                    #endif
                 }
                 print("onAppear: player.currentItem:", playerManager.player.currentItem != nil)
                 
-                // Riproduci quando pronto
-                playerManager.playWhenReady()
             }
-            .onReceive(NotificationCenter.default.publisher(for: .AVPlayerItemDidPlayToEndTime), perform: { notification in
+            .onReceive(NotificationCenter.default.publisher(for: AVPlayerItem.didPlayToEndTimeNotification), perform: { notification in
                 if let currentItem = notification.object as? AVPlayerItem,
                    currentItem == playerManager.player.currentItem {
                     dismiss()

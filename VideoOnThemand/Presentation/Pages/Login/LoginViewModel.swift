@@ -9,6 +9,7 @@ import UIKit
 import SwiftUI
 import ElechimCore
 import FirebaseCrashlytics
+import Services
 
 @MainActor
 class LoginViewModel: ObservableObject{
@@ -147,6 +148,7 @@ class LoginViewModel: ObservableObject{
     
     private func showError(from error: Error) {
         CustomLog.error(category: .VM, "\(error.localizedDescription)")
+        Reporter.shared.report(error, category: .VM)
         Utils.showError(alertMessage: &errorMessage, showAlert: &showError, from: error)
     }
     
