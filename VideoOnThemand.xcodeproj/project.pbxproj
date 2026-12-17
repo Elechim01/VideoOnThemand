@@ -11,8 +11,6 @@
 		C40C14332EA578130056EA34 /* FocusModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40C14322EA578130056EA34 /* FocusModifier.swift */; };
 		C40C14352EA57B8B0056EA34 /* PixelateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C40C14342EA57B8A0056EA34 /* PixelateView.swift */; };
 		C449FC452ECA3209009E61FC /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = C449FC442ECA3209009E61FC /* Colors.swift */; };
-		C45934452F7AAE07002661E6 /* ElechimCore in Frameworks */ = {isa = PBXBuildFile; productRef = C45934442F7AAE07002661E6 /* ElechimCore */; };
-		C45934482F7AAED6002661E6 /* Services in Frameworks */ = {isa = PBXBuildFile; productRef = C45934472F7AAED6002661E6 /* Services */; };
 		C459344A2F7AB588002661E6 /* ChronologyRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = C45934492F7AB588002661E6 /* ChronologyRepositoryProtocol.swift */; };
 		C459344C2F7AB6B4002661E6 /* ChronologyRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = C459344B2F7AB6B4002661E6 /* ChronologyRepository.swift */; };
 		C459344E2F7AB738002661E6 /* FetchChronologyUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = C459344D2F7AB738002661E6 /* FetchChronologyUseCase.swift */; };
@@ -44,8 +42,6 @@
 		C4BCC8BB2F7E5DEC00AB4144 /* SectionPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4BCC8BA2F7E5DEC00AB4144 /* SectionPages.swift */; };
 		C4BCC8BD2F7E61E200AB4144 /* PlayerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4BCC8BC2F7E61E200AB4144 /* PlayerManager.swift */; };
 		C4C044522E4FA9B700E947F4 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = C4C044502E4FA9B700E947F4 /* Localizable.strings */; };
-		C4C0F2FD30D4341C00464DC7 /* Services in Frameworks */ = {isa = PBXBuildFile; productRef = C4C0F2FC30D4341C00464DC7 /* Services */; };
-		C4C0F30030D4350200464DC7 /* ElechimCore in Frameworks */ = {isa = PBXBuildFile; productRef = C4C0F2FF30D4350200464DC7 /* ElechimCore */; };
 		C4C0F30730D43E6800464DC7 /* Services in Frameworks */ = {isa = PBXBuildFile; productRef = C4C0F30630D43E6800464DC7 /* Services */; };
 		C4C0F30A30D43EAA00464DC7 /* ElechimCore in Frameworks */ = {isa = PBXBuildFile; productRef = C4C0F30930D43EAA00464DC7 /* ElechimCore */; };
 		C4C7A78B28A2A08B001CB803 /* VideoOnThemandApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4C7A78A28A2A08B001CB803 /* VideoOnThemandApp.swift */; };
@@ -156,15 +152,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C45934482F7AAED6002661E6 /* Services in Frameworks */,
 				C45934642F7BD0A7002661E6 /* FirebaseAuth in Frameworks */,
-				C45934452F7AAE07002661E6 /* ElechimCore in Frameworks */,
 				C4C0F30730D43E6800464DC7 /* Services in Frameworks */,
-				C4C0F30030D4350200464DC7 /* ElechimCore in Frameworks */,
 				C4EC620B3031FD5300E1A12D /* FirebaseCrashlytics in Frameworks */,
 				C45934612F7BD097002661E6 /* FirebaseAnalytics in Frameworks */,
 				C4AB2F002EB79AC200DAE7BF /* CachedAsyncImage in Frameworks */,
-				C4C0F2FD30D4341C00464DC7 /* Services in Frameworks */,
 				C4C0F30A30D43EAA00464DC7 /* ElechimCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -567,13 +559,9 @@
 			name = VideoOnThemand;
 			packageProductDependencies = (
 				C4AB2EFF2EB79AC200DAE7BF /* CachedAsyncImage */,
-				C45934442F7AAE07002661E6 /* ElechimCore */,
-				C45934472F7AAED6002661E6 /* Services */,
 				C45934602F7BD097002661E6 /* FirebaseAnalytics */,
 				C45934632F7BD0A7002661E6 /* FirebaseAuth */,
 				C4EC620A3031FD5300E1A12D /* FirebaseCrashlytics */,
-				C4C0F2FC30D4341C00464DC7 /* Services */,
-				C4C0F2FF30D4350200464DC7 /* ElechimCore */,
 				C4C0F30630D43E6800464DC7 /* Services */,
 				C4C0F30930D43EAA00464DC7 /* ElechimCore */,
 			);
@@ -1075,14 +1063,6 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		C45934442F7AAE07002661E6 /* ElechimCore */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = ElechimCore;
-		};
-		C45934472F7AAED6002661E6 /* Services */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Services;
-		};
 		C45934602F7BD097002661E6 /* FirebaseAnalytics */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = C459345F2F7BD097002661E6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
@@ -1096,14 +1076,6 @@
 		C4AB2EFF2EB79AC200DAE7BF /* CachedAsyncImage */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = CachedAsyncImage;
-		};
-		C4C0F2FC30D4341C00464DC7 /* Services */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = Services;
-		};
-		C4C0F2FF30D4350200464DC7 /* ElechimCore */ = {
-			isa = XCSwiftPackageProductDependency;
-			productName = ElechimCore;
 		};
 		C4C0F30630D43E6800464DC7 /* Services */ = {
 			isa = XCSwiftPackageProductDependency;
